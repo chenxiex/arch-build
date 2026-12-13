@@ -2,19 +2,19 @@
   "version": 2,
   "data": {
     "antigravity": {
-      "version": "2.39.0-1",
+      "version": "2.40.0-1",
       "url": "https://aur.archlinux.org/packages/antigravity"
     },
     "antigravity-cli": {
-      "version": "1.5.25_4542227695927296-1",
+      "version": "1.5.30_6546581994995712-1",
       "url": "https://aur.archlinux.org/packages/antigravity-cli"
     },
     "biopass-bin": {
-      "version": "2.0.0-1",
+      "version": "2.1.0-2",
       "url": "https://aur.archlinux.org/packages/biopass-bin"
     },
     "chatgpt-desktop": {
-      "version": "26.1209.22210-1",
+      "version": "26.1209.41427-1",
       "url": "https://aur.archlinux.org/packages/chatgpt-desktop"
     },
     "metacubexd-desktop-bin": {
