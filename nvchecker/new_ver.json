@@ -6,7 +6,7 @@
       "url": "https://aur.archlinux.org/packages/antigravity"
     },
     "antigravity-cli": {
-      "version": "1.5.30_6546581994995712-1",
+      "version": "1.5.31_6688508300099584-1",
       "url": "https://aur.archlinux.org/packages/antigravity-cli"
     },
     "biopass-bin": {
@@ -14,11 +14,11 @@
       "url": "https://aur.archlinux.org/packages/biopass-bin"
     },
     "chatgpt-desktop": {
-      "version": "26.1212.21740-1",
+      "version": "26.1212.32238-1",
       "url": "https://aur.archlinux.org/packages/chatgpt-desktop"
     },
     "metacubexd-desktop-bin": {
-      "version": "1.280.1-1",
+      "version": "1.280.2-1",
       "url": "https://aur.archlinux.org/packages/metacubexd-desktop-bin"
     },
     "nvtray-git": {
