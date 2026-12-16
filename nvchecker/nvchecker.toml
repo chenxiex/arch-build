@@ -26,8 +26,5 @@ source = "aur"
 [antigravity]
 source = "aur"
 
-[biopass]
-source = "aur"
-
 [antigravity-cli]
 source = "aur"
