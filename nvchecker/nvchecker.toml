@@ -2,11 +2,6 @@
 oldver = "old_ver.json"
 newver = "new_ver.json"
 
-[setpl-git]
-source = "git"
-git = "https://github.com/horshack-dpreview/setPL.git"
-use_commit = true
-
 [steam-devices-git]
 source = "git"
 git = "https://github.com/ValveSoftware/steam-devices.git"
