@@ -9,25 +9,9 @@
       "version": "1.5.31_6688508300099584-1",
       "url": "https://aur.archlinux.org/packages/antigravity-cli"
     },
-    "biopass": {
-      "version": "1.4.1-1",
-      "url": "https://aur.archlinux.org/packages/biopass"
-    },
-    "biopass-bin": {
-      "version": "2.0.0-1",
-      "url": "https://aur.archlinux.org/packages/biopass-bin"
-    },
     "chatgpt-desktop": {
       "version": "26.1212.41730-1",
       "url": "https://aur.archlinux.org/packages/chatgpt-desktop"
-    },
-    "claude-code": {
-      "version": "2.1.316-1",
-      "url": "https://aur.archlinux.org/packages/claude-code"
-    },
-    "howdy-git": {
-      "version": "d3ab99382f88f043d15f15c1450ab69433892a1c",
-      "revision": "d3ab99382f88f043d15f15c1450ab69433892a1c"
     },
     "metacubexd-desktop-bin": {
       "version": "1.280.2-1",
@@ -36,10 +20,6 @@
     "nvtray-git": {
       "version": "3b7ca9d944b0df1de2eddbfbce9f46a9be24ed22",
       "revision": "3b7ca9d944b0df1de2eddbfbce9f46a9be24ed22"
-    },
-    "setpl-git": {
-      "version": "516baf20f0e4833e19fbdc5e66470eab91b98016",
-      "revision": "516baf20f0e4833e19fbdc5e66470eab91b98016"
     },
     "steam-devices-git": {
       "version": "22ec85e5ff5ea2e15c56d71a41bcbef46356cd60",
