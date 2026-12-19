@@ -2,19 +2,19 @@
   "version": 2,
   "data": {
     "antigravity": {
-      "version": "2.41.1-1",
+      "version": "2.42.0-1",
       "url": "https://aur.archlinux.org/packages/antigravity"
     },
     "antigravity-cli": {
-      "version": "1.6.0_6289397793030144-1",
+      "version": "1.6.1_5833254750781440-1",
       "url": "https://aur.archlinux.org/packages/antigravity-cli"
     },
     "chatgpt-desktop": {
-      "version": "26.1212.42035-1",
+      "version": "26.1215.41732-1",
       "url": "https://aur.archlinux.org/packages/chatgpt-desktop"
     },
     "dux-qt-runtime-bin": {
-      "version": "0.4.86-1",
+      "version": "0.4.88-1",
       "url": "https://aur.archlinux.org/packages/dux-qt-runtime-bin"
     },
     "metacubexd-desktop-bin": {
