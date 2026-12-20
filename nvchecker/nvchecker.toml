@@ -23,6 +23,3 @@ source = "aur"
 
 [antigravity-cli]
 source = "aur"
-
-[dux-qt-runtime-bin]
-source = "aur"
